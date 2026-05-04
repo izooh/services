@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: trafficgen-pod
+  labels:
+    app: trafficgen-pod
+spec:
+  containers:
+  - name: trafficgen-pod
+    image: opicho/traffic-gen:1.0.0
+    args:
+    - "10.110.57.94/api"
+    - "0.5"
